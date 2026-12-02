@@ -6,4 +6,4 @@
 - Spark
 - Power BI
  
-More about this course and content to be learned [Ironhack](https://www.ironhack.com)
+More about this course and content in [Ironhack](https://www.ironhack.com)
