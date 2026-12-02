@@ -1,0 +1,3 @@
+## What is Big Data and how to recognize it? ##
+*For studies purposes we have created a fictional supermarket called "Colmena Maket"*
+Big data is inteded to be use when we have a huge quantity of Data, for example in Colmena Market we don't use data to analyze the tickets from an specific date. We use it to analyze the data coming from tickets, vendors, stock supply, freezers,workers satisfaction, customer satisfaction during a large amount of time. Having the right amount, veracity and collectible data is important due to the stadistical concept of regression to the mean or regression toward the mean (also sometimes reversion to the mean). It is a statistical phenomenon where an unusually high or low measurement is likely to be followed by one closer to the average.
